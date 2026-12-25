@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Max's Pottery class calendar</title>
+<meta name="claude:search" content="A month calendar of pottery classes, courses, kids clubs and taster sessions at Max's Pottery, with prices and spaces left. People type what they want in plain words, or filter by who it's for, experience, craft, day, length and price, then open a class to book. Brown header, warm beige page, white cards and deep green buttons. Also known as a class timetable, workshop schedule or class finder.">
+<meta name="description" content="Find a pottery class in High Wycombe by date, price, age or experience.">
+<meta name="theme-color" content="#8b4e09">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23033f3b'/%3E%3Cpath d='M7 11h18l-2 13H9z' fill='%23e8e2d9'/%3E%3C/svg%3E">
+<link href="https://fonts.googleapis.com/css2?family=Bitter:wght@400;600&family=Federo&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <h1>Find a class at Max's Pottery</h1>
+    <form id="search" role="search">
+      <input id="q" type="search" autocomplete="off" enterkeyhint="search" maxlength="200" aria-label="Describe the class you want" placeholder="Try: date night in February">
+      <button>Search</button>
+    </form>
+    <div id="examples" aria-label="Example searches"></div>
+  </div>
+</header>
+<div class="wrap">
+  <details id="filters"><summary><span id="fcount">Filters</span></summary><div id="fields"></div></details>
+  <div id="status" aria-live="polite"></div>
+  <main>
+    <section id="cal" aria-label="Calendar">
+      <div class="mon"><button id="prev" aria-label="Previous month">Back</button><h2 id="mon"></h2><button id="next" aria-label="Next month">Next</button></div>
+      <div class="grid" id="grid"></div>
+      <p class="key"><span class="cls">Classes</span><span class="taste">Tasters</span><span class="kids">Kids</span><span class="paint">Paint-a-Pot</span><span class="later">Later course session</span></p>
+    </section>
+    <section id="results"><div class="rh"><h2 id="rh"></h2><button id="clearday" hidden>Show all</button></div><div id="list"><p>Loading classes...</p></div></section>
+  </main>
+</div>
+<footer>
+  <div class="wrap">
+    <h2>Not on the calendar</h2>
+    <p>Open access and private lessons are booked by time slot, so they have no fixed dates. <a href="https://maxspottery.as.me/schedule/0ee3a10c/category/Open%20Access" target="_blank" rel="noopener">Open access times</a> <a href="https://maxspottery.as.me/schedule/0ee3a10c/category/Private%20Lessons" target="_blank" rel="noopener">Private lesson times</a></p>
+    <p>This is an unofficial calendar built from the studio's public booking page. <span id="asof"></span> Spaces can go quickly, so the booking page has the final say. <a href="https://www.maxspottery.co.uk/" target="_blank" rel="noopener">Visit Max's Pottery</a></p>
+  </div>
+</footer>
+<script type="module" src="app.js"></script>
+</body>
+</html>

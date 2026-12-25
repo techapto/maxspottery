@@ -1,0 +1,11 @@
+{
+  "name": "pottery-calendar",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test tests/*.test.mjs",
+    "update": "node scripts/update.mjs",
+    "start": "npx --yes http-server -c-1 ."
+  },
+  "dependencies": { "playwright": "1.66.1" }
+}

@@ -1,0 +1,55 @@
+name: Update classes and publish site
+
+on:
+  push:
+    branches: [main]
+  schedule:
+    - cron: "17 6-21/3 * * *"   # every 3 hours from 6.17am to 9.17pm UTC
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: site
+  cancel-in-progress: false
+
+jobs:
+  site:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+      - run: npm install --no-audit --no-fund
+      - run: npm test
+      - run: npx playwright install --with-deps --only-shell chromium
+      - name: Read the booking page
+        id: read
+        # After a push, publish anyway with the saved data. On a schedule, stop
+        # here so the last good version stays up and GitHub emails you.
+        continue-on-error: ${{ github.event_name == 'push' }}
+        run: node scripts/update.mjs
+      - name: Save the new class list
+        if: steps.read.outcome == 'success'
+        run: |
+          git diff -I '"checked"' --quiet -- data/classes.json && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Update classes" -- data/classes.json
+          git push
+      - name: Gather site files
+        run: mkdir _site && cp -r index.html style.css app.js model.js search.js data _site/
+      - uses: actions/configure-pages@v6
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: _site
+      - id: deploy
+        uses: actions/deploy-pages@v5
