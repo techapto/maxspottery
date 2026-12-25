@@ -1,5 +1,6 @@
 // Reads the public Acuity booking page and writes data/classes.json.
 // It opens the page in a real browser and makes the same requests the page does.
+// On GitHub it uses the Chrome that is already installed there.
 import { chromium } from 'playwright';
 import { readFile, writeFile } from 'node:fs/promises';
 
@@ -7,7 +8,7 @@ const OWNER = '0ee3a10c', BASE = process.env.ACUITY_BASE || 'https://app.acuitys
 const OUT = process.env.OUT || new URL('../data/classes.json', import.meta.url);
 const old = JSON.parse(await readFile(OUT, 'utf8').catch(() => '{"types":{},"events":[]}'));
 
-const browser = await chromium.launch();
+const browser = await chromium.launch(process.env.CI ? { channel: 'chrome' } : {});
 let raw;
 try {
   const page = await browser.newPage({ timezoneId: 'Europe/London', locale: 'en-GB' });

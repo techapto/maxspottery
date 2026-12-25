@@ -30,7 +30,6 @@ jobs:
           node-version: 22
       - run: npm install --no-audit --no-fund
       - run: npm test
-      - run: npx playwright install --with-deps --only-shell chromium
       - name: Read the booking page
         id: read
         # After a push, publish anyway with the saved data. On a schedule, stop
