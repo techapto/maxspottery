@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-31T14:42:31Z",
+  "checked": "2027-01-01T15:07:00Z",
   "types": {
     "96928012": {"name":"Girls’ Prosecco Night - Sushi Dish and Kurinuki Tea/Sake Cup","category":"Taster Sessions","minutes":120,"price":45,"description":"Spaces limited to 10 Free glass of Prosecco or soft drink on arrival. In this two-hour pottery session, a tutor will guide you through making your own Sushi dish and tea or sale cup using handbuilding techniques. No..."},
     "96963623": {"name":"Friday Night Clay Club: Mix and Mingle Night","category":"Taster Sessions","minutes":120,"price":35,"description":"Come on your own, bring a friend, or gather a small group for a relaxed Friday night pottery session with a social twist. In this two-hour BYOB handbuilding workshop, a tutor will guide you through making your own..."},
@@ -54,7 +54,7 @@
     {"type":100815509,"calendar":14223882,"start":"2027-01-14T18:30","spots":5,"count":3,"sessions":["2027-01-14T18:30","2027-01-21T18:30","2027-01-28T18:30"]},
     {"type":96963910,"calendar":14118353,"start":"2027-01-16T19:30","spots":0},
     {"type":100352974,"calendar":14118353,"start":"2027-01-19T14:00","spots":4,"count":5,"sessions":["2027-01-19T14:00","2027-01-26T14:00","2027-02-02T14:00","2027-02-09T14:00","2027-02-16T14:00"]},
-    {"type":99840377,"calendar":14118353,"start":"2027-01-19T18:15","spots":3,"count":6,"sessions":["2027-01-19T18:15","2027-01-26T18:15","2027-02-02T18:15","2027-02-09T18:15","2027-02-16T18:15","2027-03-02T18:00"]},
+    {"type":99840377,"calendar":14118353,"start":"2027-01-19T18:15","spots":4,"count":6,"sessions":["2027-01-19T18:15","2027-01-26T18:15","2027-02-02T18:15","2027-02-09T18:15","2027-02-16T18:15","2027-03-02T18:00"]},
     {"type":100352372,"calendar":14223882,"start":"2027-01-19T18:30","spots":4},
     {"type":101768589,"calendar":14118353,"start":"2027-01-20T18:30","spots":1,"count":5,"sessions":["2027-01-20T18:30","2027-01-27T18:30","2027-02-03T18:30","2027-02-10T18:30","2027-02-24T18:30"]},
     {"type":100009418,"calendar":14118353,"start":"2027-01-22T10:00","spots":4,"count":6,"sessions":["2027-01-22T10:00","2027-01-29T10:00","2027-02-05T10:00","2027-02-12T10:00","2027-02-19T10:00","2027-02-26T10:00"]},
@@ -76,7 +76,7 @@
     {"type":99312639,"calendar":14223882,"start":"2027-02-08T13:00","spots":10},
     {"type":100914152,"calendar":14223882,"start":"2027-02-09T16:30","spots":6},
     {"type":100352372,"calendar":14223882,"start":"2027-02-09T18:30","spots":6},
-    {"type":96963791,"calendar":14223882,"start":"2027-02-12T18:30","spots":7},
+    {"type":96963791,"calendar":14223882,"start":"2027-02-12T18:30","spots":3},
     {"type":97335068,"calendar":14118353,"start":"2027-02-13T10:00","spots":6},
     {"type":102190563,"calendar":14223882,"start":"2027-02-14T12:00","spots":6,"count":3,"sessions":["2027-02-14T12:00","2027-02-20T12:00","2027-02-27T12:00"]},
     {"type":99312639,"calendar":14223882,"start":"2027-02-15T13:00","spots":10},
